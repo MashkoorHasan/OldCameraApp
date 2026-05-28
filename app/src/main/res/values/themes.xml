@@ -1,0 +1,4 @@
+<resources>
+
+    <style name="Theme.OldCamera" parent="Theme.MaterialComponents.Light" />
+</resources>

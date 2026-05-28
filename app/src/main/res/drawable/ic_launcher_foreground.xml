@@ -1,0 +1,38 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Camera Body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M26,40 c0,-2 2,-4 4,-4 h10 l4,-6 h20 l4,6 h10 c2,0 4,2 4,4 v32 c0,2 -2,4 -4,4 h-48 c-2,0 -4,-2 -4,-4 z" />
+
+    <!-- Rainbow detail (Modern Twist) -->
+    <path android:fillColor="#F44336" android:pathData="M70,36 h3 v36 h-3 z" />
+    <path android:fillColor="#FFEB3B" android:pathData="M73,36 h3 v36 h-3 z" />
+    <path android:fillColor="#4CAF50" android:pathData="M76,36 h3 v36 h-3 z" />
+
+    <!-- Lens Outer rim -->
+    <path
+        android:fillColor="#F5F5F5"
+        android:pathData="M54,56 m-16,0 a16,16 0 1,1 32,0 a16,16 0 1,1 -32,0" />
+
+    <!-- Lens Glass -->
+    <path
+        android:fillColor="#263238"
+        android:pathData="M54,56 m-13,0 a13,13 0 1,1 26,0 a13,13 0 1,1 -26,0" />
+
+    <!-- Vibrant inner ring (Modern Twist) -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M54,56 m-10,0 a10,10 0 1,1 20,0 a10,10 0 1,1 -20,0 M54,56 m-9,0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0" />
+
+    <!-- Lens Reflection -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.3"
+        android:pathData="M50,52 m-3,0 a3,3 0 1,1 6,0 a3,3 0 1,1 -6,0" />
+
+</vector>
