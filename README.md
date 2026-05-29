@@ -55,7 +55,7 @@ Android SDK 24+
 Kotlin Support Enabled
 Installation
 Clone the repository
-git clone https://github.com/mshkrhasan/old-camera.git
+git clone [https://github.com/mshkrhasan/old-camera.git](https://github.com/mshkrhasan/OldCameraApp.git)
 Open the project in Android Studio
 Sync Gradle files
 Run the app on a physical device or emulator
